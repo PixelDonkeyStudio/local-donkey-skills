@@ -2,6 +2,20 @@
 
 English | [简体中文](README.zh-CN.md)
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Skills: 6](https://img.shields.io/badge/skills-6-blue.svg)](#the-skills)
+[![GPUs: 8/16 GB](https://img.shields.io/badge/GPUs-8%2F16%20GB-brightgreen.svg)](#the-skills)
+[![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#install)
+
+**Agent skills for 8/16 GB local AI — measured, not estimated.**
+
+![Local Donkey Skills terminal demo](assets/demo.gif)
+
+```bash
+git clone https://github.com/lyklm/local-donkey-skills
+cp -r local-donkey-skills/scan-gguf-before-run ~/.claude/skills/
+```
+
 Six agent skills for people running real work on **8 GB and 16 GB GPUs** —
 the sweet spot where local AI is cheap, private, and fast enough to be useful
 every day, if you pick and tune it correctly.
@@ -42,6 +56,19 @@ trust blindly — the skills are checklists, commands, and pass/fail gates.
    from small repos as untrusted until checked.
 4. **One skill, one job.** Each skill solves one problem end to end, with a
    gate you can verify, instead of a 300-item dump.
+
+
+## More from PixelDonkeyStudio
+
+Free tools for the 8/16 GB local-AI sweet spot — measured on real hardware,
+not estimated:
+
+- **[gguf-guard](https://github.com/lyklm/gguf-guard)** — scan a GGUF before you run it (chat_template, trailing bytes, Modelfile)
+- **[local-donkey-skills](https://github.com/lyklm/local-donkey-skills)** — six agent skills for 8/16 GB local AI
+- **[Local LLM Fit Checker](https://huggingface.co/spaces/lyklm/local-llm-fit-checker)** — will it fit your GPU? + GGUF template scan in the browser
+- **[gguf-guard on Hugging Face](https://huggingface.co/spaces/lyklm/gguf-guard)** — paste-and-scan, nothing uploaded
+- **[Local Donkey Team](https://pixeldonkeystudio.gumroad.com/l/amyjyh)** — the $19 playbook: run a full local AI work crew on one 16 GB GPU
+- **[pixeldonkeystudio.com](https://pixeldonkeystudio.com)** — tools, templates, games & design
 
 ## License
 
