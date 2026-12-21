@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="526" viewBox="0 0 960 526" role="img" aria-label="local-donkey-skills — terminal">
+<rect width="960" height="100%" fill="#0d0a20"/>
+<rect x="24" y="24" width="912" height="478" rx="18" fill="#12121c" stroke="#5a46c8" stroke-width="2"/>
+<circle cx="52" cy="52" r="8" fill="#ff5f56"/><circle cx="80" cy="52" r="8" fill="#ffbd2e"/><circle cx="108" cy="52" r="8" fill="#27c93f"/>
+<text x="140" y="59" font-family="monospace" font-size="17" fill="#aaaac8">local-donkey-skills — terminal</text>
+<text x="48" y="112" font-family="monospace" font-size="19" fill="#e8e8f5">$ ls ~/.claude/skills/</text>
+<text x="48" y="146" font-family="monospace" font-size="19" fill="#60a5fa">pick-local-model-8gb-16gb/    scan-gguf-before-run/</text>
+<text x="48" y="180" font-family="monospace" font-size="19" fill="#60a5fa">tune-llama-cpp-windows/        unity-qa-with-local-agent/</text>
+<text x="48" y="214" font-family="monospace" font-size="19" fill="#60a5fa">roblox-asset-check/            framer-template-audit/</text>
+<text x="48" y="248" font-family="monospace" font-size="19" fill="#e8e8f5"></text>
+<text x="48" y="282" font-family="monospace" font-size="19" fill="#e8e8f5">&gt; &quot;What can my 16 GB GPU actually run?&quot;</text>
+<text x="48" y="316" font-family="monospace" font-size="19" fill="#4ade80">  -&gt; pick-local-model-8gb-16gb: measured, not estimated</text>
+<text x="48" y="350" font-family="monospace" font-size="19" fill="#e8e8f5">&gt; &quot;Is this GGUF safe to run?&quot;</text>
+<text x="48" y="384" font-family="monospace" font-size="19" fill="#4ade80">  -&gt; scan-gguf-before-run: template + trailing bytes</text>
+<text x="48" y="436" font-family="sans-serif" font-size="22" font-weight="bold" fill="#a3e635">6 skills. One job each. / 六个技能，一件事一个。</text></svg>

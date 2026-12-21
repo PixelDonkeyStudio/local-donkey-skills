@@ -9,10 +9,10 @@ English | [简体中文](README.zh-CN.md)
 
 **Agent skills for 8/16 GB local AI — measured, not estimated.**
 
-![Local Donkey Skills terminal demo](assets/demo.gif)
+![Local Donkey Skills terminal demo](assets/demo.svg)
 
 ```bash
-git clone https://github.com/lyklm/local-donkey-skills
+git clone https://github.com/PixelDonkeyStudio/local-donkey-skills
 cp -r local-donkey-skills/scan-gguf-before-run ~/.claude/skills/
 ```
 
@@ -63,10 +63,10 @@ trust blindly — the skills are checklists, commands, and pass/fail gates.
 Free tools for the 8/16 GB local-AI sweet spot — measured on real hardware,
 not estimated:
 
-- **[gguf-guard](https://github.com/lyklm/gguf-guard)** — scan a GGUF before you run it (chat_template, trailing bytes, Modelfile)
-- **[local-donkey-skills](https://github.com/lyklm/local-donkey-skills)** — six agent skills for 8/16 GB local AI
-- **[Local LLM Fit Checker](https://huggingface.co/spaces/lyklm/local-llm-fit-checker)** — will it fit your GPU? + GGUF template scan in the browser
-- **[gguf-guard on Hugging Face](https://huggingface.co/spaces/lyklm/gguf-guard)** — paste-and-scan, nothing uploaded
+- **[gguf-guard](https://github.com/PixelDonkeyStudio/gguf-guard)** — scan a GGUF before you run it (chat_template, trailing bytes, Modelfile)
+- **[local-donkey-skills](https://github.com/PixelDonkeyStudio/local-donkey-skills)** — six agent skills for 8/16 GB local AI
+- **[Local LLM Fit Checker](https://huggingface.co/spaces/PixelDonkeyStudio/local-llm-fit-checker)** — will it fit your GPU? + GGUF template scan in the browser
+- **[gguf-guard on Hugging Face](https://huggingface.co/spaces/PixelDonkeyStudio/gguf-guard)** — paste-and-scan, nothing uploaded
 - **[Local Donkey Team](https://pixeldonkeystudio.gumroad.com/l/amyjyh)** — the $19 playbook: run a full local AI work crew on one 16 GB GPU
 - **[pixeldonkeystudio.com](https://pixeldonkeystudio.com)** — tools, templates, games & design
 
